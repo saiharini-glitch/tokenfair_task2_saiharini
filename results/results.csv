@@ -1,0 +1,9 @@
+model,threads,pp128_mean_tok_s,pp128_sd_tok_s,tg128_mean_tok_s,tg128_sd_tok_s,ttft20_est_s,ttft100_est_s,ttft300_est_s,peak_ram_mib,load_time
+Q4_K_M,1,31.53,0.05,20.28,0.05,0.17,1.12,2.61,735.0,not separately measured
+Q4_K_M,2,63.08,0.08,29.24,0.1,0.17,1.12,2.61,735.0,not separately measured
+Q4_K_M,4,119.95,1.78,31.91,0.08,0.17,1.12,2.61,735.0,not separately measured
+Q4_K_M,6,110.01,3.7,25.35,0.4,0.17,1.12,2.61,735.0,not separately measured
+Q8_0,1,84.6,2.93,19.99,3.05,0.11,0.32,1.81,1073.6,not separately measured
+Q8_0,2,190.57,3.2,25.6,0.24,0.11,0.32,1.81,1073.6,not separately measured
+Q8_0,4,337.74,14.97,24.35,0.09,0.11,0.32,1.81,1073.6,not separately measured
+Q8_0,6,254.72,5.81,19.66,3.07,0.11,0.32,1.81,1073.6,not separately measured
