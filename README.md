@@ -32,4 +32,4 @@ Exact commands and notes are in [commands.md](commands.md).
 ChatGPT was used to help explain commands, organize supplied measurements, calculate derived values, and draft documentation. The benchmark runs were executed by the author on the stated device; reported measurements are based on the terminal outputs supplied for this report.
 
 ## Time spent
-Approximate hours spent:6 hrs
+Approximate hours spent:9 hrs
